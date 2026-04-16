@@ -1,0 +1,4 @@
+                                             DAX MEASURES
+
+
+The Total Sales represents the combined revenue from all regions, whereas the North region shows only the filtered revenue of North, allowing us to compare its individual contribution to the overall total.  
